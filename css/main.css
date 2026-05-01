@@ -1,0 +1,488 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  font-family: "Poppins", sans-serif;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+span,
+ul,
+p,
+a {
+  padding: 0px;
+  margin: 0px;
+  text-decoration: none;
+  list-style: none;
+}
+.font-12 {
+  font-size: 12px;
+}
+.font-14 {
+  font-size: 14px;
+}
+.font-16 {
+  font-size: 16px;
+}
+.font-18 {
+  font-size: 18px;
+}
+.font-20 {
+  font-size: 20px;
+}
+.font-22 {
+  font-size: 22px;
+}
+.font-24 {
+  font-size: 24px;
+}
+.font-26 {
+  font-size: 26px;
+}
+.font-28 {
+  font-size: 28px;
+}
+.font-30 {
+  font-size: 30px;
+}
+.padding-top {
+  padding-top: 80px;
+}
+.padding-bottom {
+  padding-bottom: 80px;
+}
+.padding {
+  padding: 80px 0px;
+}
+.main-heading {
+  color: var(--black);
+  font-size: 40px;
+  font-weight: 600;
+  margin-bottom: 50px;
+}
+.theme-button {
+  width: max-content;
+  padding: 10px 20px;
+  color: white !important;
+  background-color: var(--theme-color);
+  border-radius: 5px;
+}
+.sub-heading {
+  font-size: 16px;
+  color: var(--theme-color);
+}
+.title {
+}
+:root {
+  --theme-color: #525fe1;
+  --black: #231f40;
+  --gray: #868686;
+  --yello: #f86f03;
+}
+.logo {
+  font-size: 30px;
+
+  font-family: "Abril Fatface", cursive;
+}
+
+/* reset css end */
+#header {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  padding: 30px 0px;
+}
+#header.fixed-header {
+  position: fixed;
+  transition: all ease 1s;
+  background-color: rgb(255, 255, 255);
+  z-index: 99;
+
+}
+#header .search {
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  background-color: white;
+  color: var(--theme-color);
+  font-weight: 500;
+}
+#header .toggle-button {
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  background-color: white;
+  color: var(--theme-color);
+  font-weight: 500;
+
+}
+#header .navbar{
+    transition: all ease .5s;
+}
+
+#header .navbar .nav-links {
+  padding: 0px 20px;
+  color: var(--black);
+}
+.close-button{
+    display: none !important;
+    cursor: pointer;
+}
+.close-button .logo{
+    color: var(--theme-color);
+    
+}
+.close-button .close{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+}
+#header .navbar.show-deta{
+      transform: translateX(0%);
+}
+
+
+
+/* header end */
+
+/* slider start */
+#slider {
+  background: url(../images/landing-page-banner.jpg);
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  padding-top: 300px;
+  padding-bottom: 50px;
+}
+.shap-1 {
+  position: absolute;
+  top: 200px;
+  left: 0;
+}
+#slider h1 {
+  font-size: 60px;
+  font-weight: 700;
+  color: var(--black);
+}
+#slider p {
+  color: var(--gray);
+}
+#slider .banners {
+  position: relative;
+}
+#slider .banners .bnr-2 {
+  position: absolute;
+  top: -176px;
+  right: 104px;
+}
+#slider .banners .bnr-3 {
+  position: absolute;
+  top: -56px;
+  right: -114px;
+}
+/* slidrer end */
+/* popular cources start's */
+#popular-topics {
+   
+}
+#popular-topics .main-box {
+  background-color: #f1f1f1;
+  overflow: hidden;
+
+  border-radius: 10px;
+  position: relative;
+  transition: all ease 0.4s;
+}
+#popular-topics .main-box img{
+width: 100%;
+}
+#popular-topics .content {
+  padding: 20px 30px;
+}
+#popular-topics .content span {
+  color: var(--theme-color);
+}
+#popular-topics .content p {
+  color: var(--gray);
+}
+#popular-topics .content a {
+  font-weight: 600;
+  color: var(--black);
+  transition: all ease 0.3s;
+}
+#popular-topics .content a:hover {
+  color: var(--theme-color);
+}
+
+#popular-topics .main-box::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 1px;
+  width: 0px;
+  height: 3px;
+  transition: all ease 0.4s;
+  background-color: var(--theme-color);
+}
+#popular-topics .main-box:hover:after {
+  width: 100%;
+}
+#popular-topics .main-box:hover {
+  transform: translateY(-20px);
+}
+
+/* popular topics end */
+/* popular  cource start */
+#popular-cources {
+background-position: center;
+background-size: cover !important;
+background-repeat: no-repeat;
+  background: url(../images/landing-page-banner.jpg);
+}
+
+#popular-cources .main-box {
+  background-color: #ffffff;
+  overflow: hidden;
+  border-radius: 10px;
+  position: relative;
+  transition: all ease 0.4s;
+}
+#popular-cources .main-box .img-box{
+  overflow: hidden;
+
+}
+#popular-cources .main-box .img-box img{
+transition: all ease .4s;
+width: 100%;
+
+}
+#popular-cources .content {
+  padding: 30px 20px;
+}
+#popular-cources .content ul li {
+  color: var(--gray);
+}
+#popular-cources .content a {
+  font-weight: 600;
+  color: var(--black);
+  transition: all ease 0.3s;
+}
+#popular-cources .content a:hover {
+  color: var(--theme-color);
+}
+#popular-cources .rating i {
+  color: rgb(255, 136, 0);
+}
+#popular-cources .rating-box span{
+  color: var(--gray);
+}
+#popular-cources .card-bottom span{
+  color: var(--gray);
+}
+#popular-cources .card-bottom h6{
+  color: var(--theme-color);
+  font-weight: 600;
+}
+#popular-cources .main-box:hover {
+    box-shadow: 0px 10px 25px rgb(0 0 0 / 15%);
+  }
+#popular-cources .main-box:hover img{
+  transform: scale(1.1);
+  }
+ 
+
+/* popular  cource end */
+
+
+/* about us star's */
+#about .img-box{ position: relative;}
+
+#about .img-2{
+    position: absolute;
+    left: 296px;
+    top: 266px;
+}
+#about .circle{border-radius: 38% 62% 64% 36% / 43% 35% 65% 57%;
+    position: absolute;
+    border: 2px solid #FFA41B;
+    left: 310px;
+    top: 275px;
+    height: 280px;
+    width: 280px;
+    z-index: -1;
+animation-name: rotate;
+animation-duration: 10s;
+animation-iteration-count: infinite;
+animation-direction: normal;
+ 
+}
+@keyframes rotate{
+    0%{
+      transform: rotate(0deg);
+
+    }
+    100%{
+      transform: rotate(360deg);
+
+    }
+}
+#about .content p{
+    color: var(--gray);
+}
+#about .stats h3{
+    color: var(--yello) !important;
+}
+
+
+/* about us end */
+/* why choose us starts */
+
+#why-choose-us{
+    position: relative;
+    background-position: center;
+    background-size: cover !important;
+    background-repeat: no-repeat;
+      background: url(../images/landing-page-banner.jpg);
+      z-index: 1;
+}
+#why-choose-us .box{
+  background-color: white;
+  padding: 40px 30px;  
+}
+#why-choose-us .points .left{
+height: 50px;
+width: 50px;
+border-radius: 50%;
+background-color: #fccda9;
+
+}
+#why-choose-us .points .left i{
+    color: var(--yello);
+
+
+}
+#why-choose-us .points .left p{
+    color: var(--gray);
+
+
+}
+#why-choose-us .points .icon-2{
+    background-color: #d7b8ff !important;
+}
+#why-choose-us .points .icon-2 i{
+color: #7514f5 !important;
+}
+#why-choose-us .points .right{
+flex: 1;
+}
+#why-choose-us .wc-shap{
+    position: absolute;
+    bottom: 30px;
+    left: 71px;
+        z-index: -1;
+}
+
+
+/* animation */
+
+
+.jiggle:hover {
+  cursor: pointer;
+  animation-name: bounce;
+  -moz-animation-name: bounce;
+}
+@keyframes bounce {
+	0%, 100%, 20%, 50%, 80% {
+		-webkit-transform: translatex(0);
+		-ms-transform:     translatex(0);
+		transform:         translatex(0)
+	}
+	40% {
+		-webkit-transform: translatex(-30px);
+		-ms-transform:     translatex(-30px);
+		transform:         translatex(-30px)
+	}
+	60% {
+		-webkit-transform: translatex(-15px);
+		-ms-transform:     translatex(-15px);
+		transform:         translatex(-15px)
+	}
+}
+/* animation */
+
+
+
+/* why choose us end */
+
+
+#footer{
+    padding: 50px 0px;
+    padding-bottom: 10px;
+    background-color: #231f40;
+    color: white;
+}
+#footer a{
+    transition: all ease .5s;
+    font-size: 14px;
+}
+#footer .social-links a{
+    width: 50px;
+    height: 50px;
+    font-size: 18px;
+    border-radius: 5px;
+    transition: all ease .5s;
+    background-color: #363161a1;
+    
+}
+#footer .social-links a:hover{
+    background-color: var(--theme-color);
+    color: white !important;
+    
+}
+#footer a:hover{
+    color: var(--theme-color) !important;
+    
+}
+/* modal css */
+#search-modal .modal-content {
+       background-color: rgba(0, 0, 0, 0.418) !important;
+  
+}
+#search-modal .modal-header {
+    border-bottom: none !important;
+  
+}
+
+#search-modal .btn-close {
+ background: none !important;
+ opacity: 10;
+ height: 25px ;
+ border-radius: 50%;
+ width: 25px;
+margin-right: 20px;
+margin-top: 20px;
+ background-color: white !important;
+  
+}
+#search-modal .input-box {
+background-color: white;
+min-width:100%;
+padding: 20px;
+border-radius: 5px;
+  
+}
+#search-modal .input-box input{
+outline: none;
+  
+}
+#search-modal .input-box button{
+outline: none;
+border: none;
+background-color: transparent;
+  
+}
